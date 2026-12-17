@@ -8,4 +8,5 @@ autos.Add(new DieselAuto());
 foreach (Auto auto in autos)
 {
     auto.Fahren();
+    auto.Hupen();
 }

@@ -6,5 +6,9 @@ namespace Polymorphie_Autos
         {
             Console.WriteLine("Das Auto fährt mit einem unbekannten Antrieb.");
         }
+        public virtual void Hupen()
+        {
+            Console.WriteLine("Hup! Hup!");
+        }
     }
 }
